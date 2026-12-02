@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DBDS | SyncBridge Core (Indy-1)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="brand">SyncBridge Core</div>
+    <div class="brand-sub">Indy-1 &middot; CS 4850 &middot; Fall 2026</div>
+    <a href="index.html">Home</a>
+    <a href="srs.html">Software Requirements</a>
+    <a href="sdd.html">Software Design</a>
+    <a href="ddd.html" class="active">Database Design</a>
+    <a href="str.html">Test Report</a>
+    <a href="video.html">Demo Video</a>
+    <a href="https://github.com/SyncBridge-Core/SyncBridge" target="_blank" rel="noopener">GitHub &#8599;</a>
+  </nav>
+  <div class="doc-page">
+    <div class="doc-header">
+      <h1>Database Design Specification (DBDS)</h1>
+      <div>
+        <a class="button" href="docs/Indy-1-SyncBridge-DBDS.pdf" target="_blank" rel="noopener">Open PDF</a>
+        <a class="button" href="docs/Indy-1-SyncBridge-DBDS.pdf" download>Download</a>
+      </div>
+    </div>
+    <div class="doc-body">
+      <iframe name="viewer" src="docs/Indy-1-SyncBridge-DBDS.pdf" title="Database Design Specification (DBDS)"></iframe>
+      <nav class="toc">
+        <h2>Sections</h2>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=1#page=1" target="viewer">Cover Page<span class="pg">1</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=3#page=3" target="viewer">1.0 Introduction<span class="pg">3</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=3#page=3" target="viewer">1.1 Purpose<span class="pg">3</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=3#page=3" target="viewer">1.2 Scope<span class="pg">3</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=3#page=3" target="viewer">2.0 Database Design Goals and Scope<span class="pg">3</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=4#page=4" target="viewer">3.0 Domain-to-Persistence Model<span class="pg">4</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=4#page=4" target="viewer">3.1 Simplified Persistence Strategy<span class="pg">4</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=4#page=4" target="viewer">3.2 Deliberate Simplifications<span class="pg">4</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=5#page=5" target="viewer">4.0 Logical Relational Design and ERD<span class="pg">5</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=5#page=5" target="viewer">4.1 Relationship Summary<span class="pg">5</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=6#page=6" target="viewer">5.0 Data Dictionary<span class="pg">6</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=6#page=6" target="viewer">5.1 AppUser<span class="pg">6</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=6#page=6" target="viewer">5.2 Recipe<span class="pg">6</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=6#page=6" target="viewer">5.3 RecipeStep<span class="pg">6</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=6#page=6" target="viewer">5.4 RecipeMaterialRequirement<span class="pg">6</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=6#page=6" target="viewer">5.5 RecipeEquipmentRequirement<span class="pg">6</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=7#page=7" target="viewer">5.6 Material<span class="pg">7</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=7#page=7" target="viewer">5.7 Equipment<span class="pg">7</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=8#page=8" target="viewer">5.8 ProductionOrder<span class="pg">8</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=8#page=8" target="viewer">5.9 Batch<span class="pg">8</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=9#page=9" target="viewer">5.10 BatchStepExecution<span class="pg">9</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=9#page=9" target="viewer">5.11 Verification Persistence<span class="pg">9</span></a>
+      <a class="lvl3" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=9#page=9" target="viewer">5.11.1 MaterialVerification<span class="pg">9</span></a>
+      <a class="lvl3" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=10#page=10" target="viewer">5.11.2 EquipmentVerification<span class="pg">10</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=10#page=10" target="viewer">5.12 Deviation<span class="pg">10</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=11#page=11" target="viewer">5.13 ElectronicSignature<span class="pg">11</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=11#page=11" target="viewer">5.14 AuditEvent<span class="pg">11</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=11#page=11" target="viewer">5.15 Relationship Summary<span class="pg">11</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=12#page=12" target="viewer">6.0 Integrity and Performance<span class="pg">12</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=12#page=12" target="viewer">6.1 Integrity Strategy<span class="pg">12</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=12#page=12" target="viewer">6.2 Indexing Strategy<span class="pg">12</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=13#page=13" target="viewer">7.0 Entity Framework Core and SQL Server Implementation<span class="pg">13</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=13#page=13" target="viewer">7.1 EF Core Mapping<span class="pg">13</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=13#page=13" target="viewer">7.2 Transaction Handling<span class="pg">13</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=13#page=13" target="viewer">7.3 SQL Server Conventions<span class="pg">13</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=13#page=13" target="viewer">7.4 Migrations and Seed Data<span class="pg">13</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=14#page=14" target="viewer">8.0 Reporting and EBR Data Support<span class="pg">14</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=14#page=14" target="viewer">8.1 Electronic Batch Record<span class="pg">14</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=14#page=14" target="viewer">8.2 Review by Exception<span class="pg">14</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=14#page=14" target="viewer">8.3 REST Persistence<span class="pg">14</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=15#page=15" target="viewer">9.0 Requirements and Design Traceability<span class="pg">15</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=15#page=15" target="viewer">9.1 Functional Requirement Traceability<span class="pg">15</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=15#page=15" target="viewer">9.2 Non-Functional Requirement Impacts<span class="pg">15</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=16#page=16" target="viewer">9.3 Business Rule Persistence Support<span class="pg">16</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=16#page=16" target="viewer">9.4 Architectural Decisions Used<span class="pg">16</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=17#page=17" target="viewer">10.0 Acceptance Criteria and Definition of Done<span class="pg">17</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=17#page=17" target="viewer">10.1 Database Design Acceptance Criteria<span class="pg">17</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=17#page=17" target="viewer">10.2 Definition of Done<span class="pg">17</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=18#page=18" target="viewer">Appendix A – Database Quick Reference<span class="pg">18</span></a>
+      <a class="lvl2" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=18#page=18" target="viewer">Appendix A.1 Implementation Sequence<span class="pg">18</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=18#page=18" target="viewer">Appendix B — Controlled Database Design Amendment<span class="pg">18</span></a>
+      <a class="lvl1" href="docs/Indy-1-SyncBridge-DBDS.pdf?p=21#page=21" target="viewer">Appendix C — Controlled Database Design Amendment<span class="pg">21</span></a>
+      </nav>
+    </div>
+  </div>
+</body>
+</html>
