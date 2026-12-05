@@ -59,6 +59,11 @@ a { color: var(--black); }
 
 .sidebar a:hover { background: #2a2a2a; }
 
+.sidebar .divider {
+  border-bottom: 1px solid #333333;
+  margin: 10px 0;
+}
+
 .sidebar a.active {
   background: var(--gold);
   color: var(--black);
@@ -137,6 +142,9 @@ h2 { margin: 0 0 12px; font-size: 20px; }
 }
 
 .button:hover { background: var(--gold); color: var(--black); }
+
+.button.primary { background: var(--gold); color: var(--black); }
+.button.primary:hover { background: var(--black); color: var(--gold); }
 
 /* ---------- Document pages (SRS / SDD) ---------- */
 
